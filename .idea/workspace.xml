@@ -1,40 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="f6d45add-18cf-4690-a33b-ae50c05e4082" name="更改" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/toutiao_backend.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/cache/news_cache.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/config/cache_config.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/config/db_config.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/crud/favorite.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/crud/history.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/crud/news.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/crud/news_cache.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/crud/users.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/models/favorite.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/models/history.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/models/news.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/models/users.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/routers/favorite.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/routers/history.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/routers/news.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/routers/users.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/schemas/base.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/schemas/favorite.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/schemas/history.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/schemas/users.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_main.http" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/utils/Auth.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/utils/exception.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/utils/exception_handlers.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/utils/response.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/utils/security.py" afterDir="false" />
-    </list>
+    <list default="true" id="f6d45add-18cf-4690-a33b-ae50c05e4082" name="更改" comment="修改" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -49,6 +16,12 @@
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="PUSH_TAGS">
+      <GitPushTagMode>
+        <option name="argument" value="--tags" />
+        <option name="title" value="All" />
+      </GitPushTagMode>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="HttpClientSelectedEnvironments">
@@ -134,8 +107,17 @@
       <workItem from="1782741023060" duration="5307000" />
       <workItem from="1782811544121" duration="10448000" />
       <workItem from="1782874053817" duration="2557000" />
-      <workItem from="1782899735294" duration="8071000" />
+      <workItem from="1782899735294" duration="8432000" />
     </task>
+    <task id="LOCAL-00001" summary="修改">
+      <option name="closed" value="true" />
+      <created>1782921008061</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1782921008061</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -178,6 +160,10 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="修改" />
+    <option name="LAST_COMMIT_MESSAGE" value="修改" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
