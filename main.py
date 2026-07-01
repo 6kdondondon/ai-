@@ -1,0 +1,40 @@
+from fastapi import FastAPI
+
+from config.db_config import async_engine
+
+from routers import news, users, favorite, history
+from fastapi.middleware.cors import CORSMiddleware
+
+from utils.exception_handlers import register_exception_handlers
+
+
+
+app = FastAPI()
+#注册全局处理器
+register_exception_handlers(app)
+#添加CORS中间件
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["http://localhost:5173"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
+
+
+
+@app.get("/")
+async def root():
+    return {"message": "Hello World"}
+
+#挂载路由/注册路由
+app.include_router(news.router)
+app.include_router(users.router)
+app.include_router(favorite.router)
+app.include_router(history.router)
+@app.on_event("shutdown")
+async def shutdown():
+    await async_engine.dispose()
+
+
